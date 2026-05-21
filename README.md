@@ -33,18 +33,19 @@ Building this project gave me hands-on practice with concepts that transfer dire
 ## Installation
 
 You'll need Python 3.8 or newer.
+```bash
 
-​```bash
 # Clone the repo
-git clone https://github.com/TRAVERSIE/zelda-pygame.git
+got clone https://github.com/TRAVERSIE/zelda-pygame.git
 cd zelda-pygame
 
 # Install pygame
 pip install pygame
 
 # Run the game
-python zelda_game.py
-​```
+python zelda-pygame.py
+```
+​
 
 ## Controls
 
